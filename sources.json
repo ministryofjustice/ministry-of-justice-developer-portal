@@ -1,30 +1,6 @@
 {
   "sources": [
     {
-      "id": "cloud-platform",
-      "name": "Cloud Platform User Guide",
-      "description": "User guide for the Cloud Platform — Kubernetes-based hosting on AWS.",
-      "category": "platform",
-      "repo": "ministryofjustice/cloud-platform-user-guide",
-      "branch": "main",
-      "docsPath": "source/documentation",
-      "format": "tech-docs-template",
-      "owner_slack": "#cloud-platform",
-      "enabled": true
-    },
-    {
-      "id": "modernisation-platform",
-      "name": "Modernisation Platform User Guide",
-      "description": "User guide for the Modernisation Platform — infrastructure-as-code hosting on AWS.",
-      "category": "platform",
-      "repo": "ministryofjustice/modernisation-platform",
-      "branch": "main",
-      "docsPath": "source",
-      "format": "tech-docs-template",
-      "owner_slack": "#modernisation-platform",
-      "enabled": true
-    },
-    {
       "id": "analytical-platform",
       "name": "Analytical Platform",
       "description": "Documentation for the Analytical Platform — data analysis and tooling.",
@@ -48,6 +24,18 @@
       "enabled": true
     },
     {
+      "id": "cloud-platform",
+      "name": "Cloud Platform User Guide",
+      "description": "User guide for the Cloud Platform — Kubernetes-based hosting on AWS.",
+      "category": "platform",
+      "repo": "ministryofjustice/cloud-platform-user-guide",
+      "branch": "main",
+      "docsPath": "source/documentation",
+      "format": "tech-docs-template",
+      "owner_slack": "#cloud-platform",
+      "enabled": true
+    },
+    {
       "id": "codespaces-user-guide",
       "name": "Justice Engineering Codespaces Guidance",
       "description": "Documentation for access and usage of Github Codespaces",
@@ -56,6 +44,18 @@
       "branch": "main",
       "docsPath": "docs",
       "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "integration-hub",
+      "name": "Integration Hub User Guide",
+      "description": "User guide for the Integration Hub — standardised integration services including file transfer, API integrations, and event streaming.",
+      "category": "platform",
+      "repo": "ministryofjustice/integration-hub",
+      "branch": "main",
+      "docsPath": "source",
+      "format": "tech-docs-template",
+      "owner_slack": "#integration-hub-team",
       "enabled": true
     },
     {
@@ -79,15 +79,15 @@
       "enabled": true
     },
     {
-      "id": "integration-hub",
-      "name": "Integration Hub User Guide",
-      "description": "User guide for the Integration Hub — standardised integration services including file transfer, API integrations, and event streaming.",
+      "id": "modernisation-platform",
+      "name": "Modernisation Platform User Guide",
+      "description": "User guide for the Modernisation Platform — infrastructure-as-code hosting on AWS.",
       "category": "platform",
-      "repo": "ministryofjustice/integration-hub",
+      "repo": "ministryofjustice/modernisation-platform",
       "branch": "main",
       "docsPath": "source",
       "format": "tech-docs-template",
-      "owner_slack": "#integration-hub-team",
+      "owner_slack": "#modernisation-platform",
       "enabled": true
     }
   ]
