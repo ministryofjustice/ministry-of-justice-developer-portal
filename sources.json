@@ -77,6 +77,18 @@
         "linkPathPrefix": "standards/"
       },
       "enabled": true
+    },
+    {
+      "id": "integration-hub",
+      "name": "Integration Hub User Guide",
+      "description": "User guide for the Integration Hub — standardised integration services including file transfer, API integrations, and event streaming.",
+      "category": "platform",
+      "repo": "ministryofjustice/integration-hub",
+      "branch": "main",
+      "docsPath": "source",
+      "format": "tech-docs-template",
+      "owner_slack": "#integration-hub-team",
+      "enabled": true
     }
   ]
 }
