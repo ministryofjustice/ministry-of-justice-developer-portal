@@ -119,10 +119,11 @@ A PAT may be appropriate for short-lived testing or where the preferred authenti
 
 If you use a PAT, use a fine-grained PAT where possible. Give it only the repository access and permissions it needs and set an appropriate expiry.
 
-## Requesting a GitHub App
+A classic PAT with `read:packages` may be needed to download a package or container image when the registry requires it
+and `GITHUB_TOKEN` or another supported alternative cannot be used.
 
-If, after reviewing this guidance, you need a GitHub App, raise an issue using this
-[template](https://github.com/ministryofjustice/developer-experience-github-management/issues/new?template=request-a-github-app.yml).
+## Requesting a GitHub credential
 
-The template will collect the information the Developer Experience team needs to review your request
-and create the app.
+If, after reviewing this guidance, you need a dedicated GitHub App or a PAT, use the
+[GitHub credential request form](https://github.com/ministryofjustice/developer-experience-github-management/issues/new?template=request-a-github-credential.yml).
+Explain what access the workload needs and why the preferred authentication options cannot meet that need.
