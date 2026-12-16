@@ -80,12 +80,11 @@
   },
   "overrides": {
     "preact": "10.29.4",
-    "vite": "8.0.16",
+    "vite": "8.1.6",
     "tldts": "7.4.5",
     "tldts-core": "7.4.5",
     "postcss": "^8.5.23",
     "sharp": "^0.35.0"
-
   },
   "allowScripts": {
     "@parcel/watcher@2.5.6": true,
