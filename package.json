@@ -40,12 +40,12 @@
   },
   "homepage": "https://github.com/ministryofjustice/ministry-of-justice-developer-portal#readme",
   "dependencies": {
-    "@ministryofjustice/frontend": "9.0.0",
+    "@ministryofjustice/frontend": "11.0.0",
     "caniuse-lite": "1.0.30001806",
     "govuk-frontend": "6.4.0",
     "gray-matter": "4.0.3",
     "moment": "2.30.1",
-    "next": "16.2.11",
+    "next": "16.4.5",
     "posthog-js": "1.417.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
@@ -80,12 +80,11 @@
   },
   "overrides": {
     "preact": "10.29.4",
-    "vite": "8.0.16",
+    "vite": "8.1.6",
     "tldts": "7.4.5",
     "tldts-core": "7.4.5",
     "postcss": "^8.5.23",
     "sharp": "^0.35.0"
-
   },
   "allowScripts": {
     "@parcel/watcher@2.5.6": true,

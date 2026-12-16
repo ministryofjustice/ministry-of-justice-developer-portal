@@ -1,5 +1,7 @@
 # Ministry of Justice Developer Portal
 
+[![Repository compliance](https://github-community.service.justice.gov.uk/repository-standards/api/ministry-of-justice-developer-portal/badge)](https://github-community.service.justice.gov.uk/repository-standards/technical-standard/repositories/ministry-of-justice-developer-portal)
+
 A cross-government developer portal inspired by [Singapore's Government Developer Portal](https://developer.tech.gov.sg/), built with GOV.UK styles.
 
 **Status:** Alpha — this is a proof of concept.
