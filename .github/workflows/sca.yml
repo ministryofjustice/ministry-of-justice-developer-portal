@@ -224,4 +224,4 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: SBOM
-        uses: ministryofjustice/devsecops-actions/sca/sbom@9ec6779d39e07ca69ecf17baf5208a4b0095c10b # v1.6.0
+        uses: ministryofjustice/devsecops-actions/sca/sbom@74ec8f1fc7c940d60308af5b2591705dacff5d70 # v1.6.0
